@@ -42,3 +42,28 @@ Beware that they are not used yet because the versions are still hardcoded
 - `:[0-9.]+"` with `:_"`
 - `:\$[a-zA_Z]+[vV]ersion'` with `:_'`
 - `:\$[a-zA_Z]+[vV]ersion"` with `:_"`
+
+## Verify the app still works
+
+duh
+
+## Remove stuff and commit
+
+
+```diff
+-pluginManagement {
+-    repositories {
+-        gradlePluginPortal()
+-        mavenLocal() 
+-    }
+-}
+
+plugins {
+    // See https://jmfayard.github.io/refreshVersions
+    id 'de.fayard.refreshVersions' version '0.10.0'
+}
+
+-refreshVersions {
+-    enableBuildSrcLibs()
+-}
+```
