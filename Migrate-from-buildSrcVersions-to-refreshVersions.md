@@ -55,13 +55,13 @@ refreshVersions {
 
 ```bash
 ./gradlew help
- ./gradlew buildSrcVersions
+./gradlew buildSrcVersions
 ./gradlew help
 ./gradlew refreshVersions
 ./gradlew help
 ```
 
-- commit everything, except the pluginManagement block
+- commit everything, except the pluginManagement block and buildSrcLibs
 
 ```diff
 -pluginManagement {
@@ -69,5 +69,8 @@ refreshVersions {
 -       gradlePluginPortal()
 -       mavenLocal() 
 -   }
+-}
+-buildSrcVersions {
+-    enableBuildSrcLibs()
 -}
 ```
