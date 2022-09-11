@@ -13,7 +13,7 @@ Things where ease of iteration and collaboration is key belong to the wiki:
 - [Draft changelog for the unreleased version](https://github.com/jmfayard/refreshVersions/wiki/Changelog-unreleased)
 - Draft documentation for an unreleased feature
 - Draft for articles related to Gradle or refreshVersions
-- Short tips and tricks
+- Short tips and tricks for example [Gradle tips and tricks](https://github.com/jmfayard/refreshVersions/wiki/Gradle-tips-and-tricks)
 
 
 ### Bad fit 💣
