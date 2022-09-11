@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Troubleshooting.md",
+            "file": "Home.md",
             "mode": "source",
             "source": false
           }
@@ -77,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Troubleshooting.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Troubleshooting.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Troubleshooting.md"
+                "file": "Home.md"
               }
             }
           }
@@ -131,6 +131,7 @@
   "active": "ee716875e4272c4a",
   "lastOpenFiles": [
     "Changelog-unreleased.md",
+    "Gradle tips and tricks.md",
     "Home.md",
     "Troubleshooting.md",
     "RefreshVersions ♥️ Gradle Version Catalog.md",

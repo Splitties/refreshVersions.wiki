@@ -9,17 +9,19 @@ The purpose of the wiki is to give a lighweight way to collaborate on the docume
 ### Good fit ✅
 Things where ease of iteration and collaboration is key belong to the wiki:
 
-- New features that will require documentation
-- Troubleshooting page
+- [Troubleshooting common errors](https://github.com/jmfayard/refreshVersions/wiki/Troubleshooting)
+- [Draft changelog for the unreleased version](https://github.com/jmfayard/refreshVersions/wiki/Changelog-unreleased)
+- Draft documentation for an unreleased feature
 - Draft for articles related to Gradle or refreshVersions
-- Draft changelog for the unreleased version
+- Short tips and tricks
+
 
 ### Bad fit 💣
 The wiki is not designed for things that should be triple checked before publishing. For example
 
 - README once published
 - Changelog once published
-- Setup once published https://jmfayard.github.io/refreshVersions/setup/
+- Main documentation once released, typically the setup page should be triple checked https://jmfayard.github.io/refreshVersions/setup/
 - Articles once published
 - ...
 
