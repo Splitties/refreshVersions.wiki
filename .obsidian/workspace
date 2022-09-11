@@ -1,0 +1,139 @@
+{
+  "main": {
+    "id": "94f5cc3d87b85d79",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee716875e4272c4a",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "≈.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "294f6e50d62ec4fd",
+    "type": "split",
+    "children": [
+      {
+        "id": "24e1ddab6091c158",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bd596787b4f49abf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "4a1a8e7c644fa63e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "118d897d5a7ce3a6",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1ca61bde755578d2",
+    "type": "split",
+    "children": [
+      {
+        "id": "1e81316000f04d68",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "11c738c34f682967",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "≈.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "af5c82f6ba4f2ce0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "≈.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "96ea048abfffd68d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "17b052ecb6c26f6a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "≈.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "ee716875e4272c4a",
+  "lastOpenFiles": [
+    "Migrate-from-buildSrcVersions-to-refreshVersions.md",
+    "Home.md",
+    "≈.md",
+    "TO DONE.md",
+    "Migrate-semi-automatically-to-refreshVersions.md"
+  ]
+}
