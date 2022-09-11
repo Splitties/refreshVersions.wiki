@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "RefreshVersions ♥️ Gradle Version Catalog.md",
+            "file": "Troubleshooting.md",
             "mode": "source",
             "source": false
           }
@@ -77,7 +77,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "RefreshVersions ♥️ Gradle Version Catalog.md",
+                "file": "Troubleshooting.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -94,7 +94,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "RefreshVersions ♥️ Gradle Version Catalog.md",
+                "file": "Troubleshooting.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "RefreshVersions ♥️ Gradle Version Catalog.md"
+                "file": "Troubleshooting.md"
               }
             }
           }
@@ -130,9 +130,11 @@
   },
   "active": "ee716875e4272c4a",
   "lastOpenFiles": [
-    "Migrate-from-buildSrcVersions-to-refreshVersions.md",
+    "Changelog-unreleased.md",
     "Home.md",
+    "Troubleshooting.md",
     "RefreshVersions ♥️ Gradle Version Catalog.md",
+    "Migrate-from-buildSrcVersions-to-refreshVersions.md",
     "TO DONE.md",
     "Migrate-semi-automatically-to-refreshVersions.md"
   ]

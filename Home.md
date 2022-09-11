@@ -1,9 +1,49 @@
 Welcome to the refreshVersions wiki!
 
+## Why?
+
+The purpose of the wiki is to give a lighweight way to collaborate on the documentation when ease of iteration is key.
+
+## What belongs here?
+
+### Good fit ✅
+Things where ease of iteration and collaboration is key belong to the wiki:
+
+- New features that will require documentation
+- Troubleshooting page
+- Draft for articles related to Gradle or refreshVersions
+- Draft changelog for the unreleased version
+
+### Bad fit 💣
+The wiki is not designed for things that should be triple checked before publishing. For example
+
+- README once published
+- Changelog once published
+- Setup once published https://jmfayard.github.io/refreshVersions/setup/
+- Articles once published
+- ...
 
 
-If you see a broken link on the wiki, it may well be because the draft is article was published elsewhere already:
+### What used to be here?
+
+If you see a broken link on the wiki, the most probable reason is that the draft is article was published elsewhere already:
 
 - [Migrate-from-buildSrcVersions-to-refreshVersions](https://jmfayard.github.io/refreshVersions/gradle-buildsrcversions/)
 - [Migrate-semi-automatically-to-refreshVersions]()
+
+
+## How?
+
+You can always read the latest available version at
+-> https://github.com/jmfayard/refreshVersions/wiki
+
+From there you can edit any page... except that the wiki is restricted to collaborators of the project. [Contact @jmfayard](https://jmfayard.dev/contact/) if you want to help with the documentation.
+
+You can also use `git` and your favorite editor/IDE to edit the wiki
+
+> ``git clone https://github.com/jmfayard/refreshVersions.wiki.git`
+
+Note: an editor or IDE designed for programming will work, but writing is a different beast than programming, so you may want to check the awesome https://obsidian.md/ with the [obsidian git plugin](https://github.com/denolehov/obsidian-git)
+
+
 
