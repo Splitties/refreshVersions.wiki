@@ -1,5 +1,9 @@
 Common errors you may encounter with refreshVersions and you can fix them
 
+## TODO make refreshVersions self-documenting
+
+See https://github.com/jmfayard/refreshVersions/issues/609
+
 ## Groovy: cannot resolve use auto-completion or resolve symbole de.fayard.*
 
 - When: using the Groovy DSL
